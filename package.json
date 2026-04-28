@@ -1,0 +1,26 @@
+{
+  "name": "mintlify-shots",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A <Screenshot> directive + Playwright pipeline that captures light/dark PNG pairs and rewrites Mintlify <Frame> blocks in MDX.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frontic/mintlify-shots.git"
+  },
+  "scripts": {
+    "shots": "tsx scripts/screenshots.ts",
+    "shots:force": "tsx scripts/screenshots.ts --force",
+    "shots:login": "tsx scripts/screenshots.ts --login"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "fast-glob": "^3.3.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
